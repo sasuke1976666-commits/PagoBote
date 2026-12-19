@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip":"PagoGrade.aternos.me,
+    "ip": "PagoGrade.aternos.me,
     "port":42267,
     "version":"1.8.8",
     "try-creative": false
